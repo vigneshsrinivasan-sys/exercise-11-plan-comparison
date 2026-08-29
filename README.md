@@ -1,6 +1,6 @@
 # Exercise 11 — Plan Comparison — Core vs. Elevate
 
-[Live demo ↗](https://vigneshsrinivasan-sys.github.io/exercise-11-plan-comparison/) · [HTML source](index.html) · [CSS source](styles.css)
+[Live demo](https://vigneshsrinivasan-sys.github.io/exercise-11-plan-comparison/) · [HTML source](index.html) · [CSS source](styles.css)
 
 ![Rendered preview](preview.png)
 
