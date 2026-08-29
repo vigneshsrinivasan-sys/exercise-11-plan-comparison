@@ -1,6 +1,6 @@
 # Exercise 11 — Plan Comparison — Core vs. Elevate
 
-[Live demo](https://vigneshsrinivasan-sys.github.io/exercise-11-plan-comparison/) · [View source](https://github.com/vigneshsrinivasan-sys/exercise-11-plan-comparison)
+[Live demo ↗](https://vigneshsrinivasan-sys.github.io/exercise-11-plan-comparison/) · [HTML source](index.html) · [CSS source](styles.css)
 
 ![Rendered preview](preview.png)
 
@@ -25,4 +25,3 @@ Two plan components use distinct styling while maintaining a shared structure, w
 ## Sequence
 
 **Exercise 11 of 27** · Independent practice
-
