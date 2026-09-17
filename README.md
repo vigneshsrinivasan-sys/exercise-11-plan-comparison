@@ -24,4 +24,4 @@ Two plan components use distinct styling while maintaining a shared structure, w
 
 ## Sequence
 
-**Exercise 11 of 27** · Independent practice
+**Exercise 11** · Independent practice
